@@ -10,10 +10,10 @@ A .psd file is basically the Photoshop file which we need to interact with. Phot
 
 Our code interacts with these layers and we basically just print data into which ever layer we want. 
 Eg : To print "My name is Harsh" we can follow the following steps
-Create 2 layers namely base text and name 
-Base text : My name is and name would be Harsh in this case, we can now feed data to the "name" layer and can print whatever name we want to do
-
-
+Create 2 layers "base_text" and "name"  <br />
+"base_text" = My name is <br />
+"name" = Harsh <br/>
+We can feed the "name" layer with any data we want.
 ## Requirements
 
 * Photoshop
